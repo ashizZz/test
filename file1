@@ -1,0 +1,15 @@
+
+
+
+sources:
+  syslog_udp_514:
+    type: syslog
+    mode: udp
+    port: 514
+    sink: ngsiem
+sinks:
+  humio:
+    type: hec
+    proxy: none
+    token: b07494479bbb4207871431ab66a0a79d
+    url: https://252bcfc3affd4608b77fd0b4e7b55f0c.ingest.us-2.crowdstrike.com
